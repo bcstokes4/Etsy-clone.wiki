@@ -1,1 +1,2 @@
-<img width="1389" alt="Screenshot 2023-11-29 at 12 41 32 PM" src="https://github.com/bcstokes4/Etsy-clone/assets/115053813/409bbbcf-1ab6-4cf2-a3ac-1be6e97daa03">
+
+<img width="1396" alt="Screenshot 2023-11-29 at 12 45 24 PM" src="https://github.com/bcstokes4/Etsy-clone/assets/115053813/fea8f05f-5a3a-407a-93e4-acdb129d0d56">
