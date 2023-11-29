@@ -1,3 +1,13 @@
+# Users
+
+ - A user will be able to log in from any page
+
+ - Logged in users will be able to log out from any page
+
+ - Users without an account will be able to sign up from any page
+
+ - Users without an account will be able to log in as demo user from any page
+
 # Products
 
  - A user will be able to view all items in the website
