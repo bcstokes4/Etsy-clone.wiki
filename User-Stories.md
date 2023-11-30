@@ -53,7 +53,7 @@
 
 - As an unregistered and unauthorized user, I want to be able to view the details of a single product upon clicking on the product on the `/products/:productId` page.
   - When I'm on the `/products/:productId` page: 
-    - I will be able to view all of the information regarding the product such as the seller, price, description
+    - I want to be able to view all of the information regarding the product such as the seller, price, description
     - All of the reviews for the product will also be displayed under the product
     - The ability to add to cart as well as the quantity will be on the page
 
