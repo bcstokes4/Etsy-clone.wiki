@@ -12,7 +12,7 @@
 
 ## Vendor Creation
 
- - Allowing users to register as official vendors in which other users can become a part of and post products under their collective vendor 
+ - Allowing users to register as official vendors, which other users can become a part of and post products under their collective vendor 
    name
 
 ## Sign in via Google Chrome/authentication via email
