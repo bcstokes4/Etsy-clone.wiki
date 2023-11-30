@@ -43,7 +43,7 @@
 - As an unregistered and unauthorized user, I want to be able to view all of the products being listed on the `/products` page.
   - When I'm on the `/products` page:
     - I would like to see the most popular products from each category immediately listed.
-    - I would like the ability to click on a category from a menu above all the product listings to immediately filter all the products to pertain to that category only.
+    - I would like the ability to click on a category from a menu above all the product listings to immediately filter all the products that pertain to that category only.
         - in order to view the products more appropriately
     - I would like the ability to quickly add the product to the cart via a modal without having to go to the details page.
         - A quick view button on the product will appear upon hover to allow this
