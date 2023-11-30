@@ -1,12 +1,17 @@
 # Bonus Features for Future Implementation
 
-## A vast amount of seed data
- - This will make the site look more legitimate and give it a better feel
+## Search Querying and/or Page Filtration
 
-## Some sort of additional parameters when searching for a product
-
- - I will try to add one of the traditional filtering systems that you see on sites such as Amazon where you can adjust search by price, brand, etc
-
-## Search Querying
+ - Addition one of the traditional filtering systems that you see on sites such as Amazon where you can adjust search by price, brand, sport, gender-specific fashion, etc
 
  - Traditional keyword searching
+
+## Coupon Advertisements from Vendors
+
+ - Implementation of coupons throughout the site that various vendors have posted for users to use during checkout
+
+## Sign in via Google Chrome/authentication via email
+
+ - Adding the option to sign up for SportHub through google 
+ 
+ - Sending the user an email to further authenticate their account
