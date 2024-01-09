@@ -1,10 +1,5 @@
-# Bonus Features for Future Implementation
+# Features for Future Implementation
 
-## Search Querying and/or Page Filtration
-
- - Adding the traditional filtering system that you see on many popular commerce sites where you can adjust search by price, brand, sport, gender-specific fashion, etc
-
- - Traditional keyword searching
 
 ## Coupon Advertisements from Sellers
 
